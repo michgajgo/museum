@@ -1,0 +1,7 @@
+*.unity -whitespace
+*.asset -whitespace
+*.meta -whitespace
+*.jpg binary
+*.png binary
+*.blend binary
+*.gz binary

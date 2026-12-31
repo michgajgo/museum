@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#090c0d">
+<meta name="description" content="조각상과 회랑, 조용한 밤의 경찰서. 1인칭 건축 탐방.">
+<title>R.P.D. — Museum</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+html,body,canvas{margin:0;width:100%;height:100%;overflow:hidden;background:#090c0d;touch-action:none;user-select:none}
+canvas{display:block;outline:none;cursor:grab}
+canvas:active{cursor:grabbing}
+#load{position:fixed;bottom:9vh;left:calc(50% - 64px);width:128px;height:1px;background:#282c28;pointer-events:none}
+#load i{display:block;width:3%;height:1px;background:#bbab82;box-shadow:0 0 9px #c2aa68;transition:width .22s}
+#fail{margin:0;position:fixed;top:47%;width:100%;text-align:center;font:15px system-ui;color:#d8cdb6}
+</style>
+</head>
+<body>
+<canvas aria-label="야간 경찰서 1인칭 탐방. WASD로 이동, 드래그로 시선 변경." tabindex="0"></canvas>
+<div id="load"><i></i></div>
+<div id="fail" role="alert"></div>
+<script type="module" src="./station.js"></script>
+</body>
+</html>
