@@ -5,3 +5,4 @@
 *.png binary
 *.blend binary
 *.gz binary
+station.js -whitespace linguist-generated

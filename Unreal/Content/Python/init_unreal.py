@@ -14,8 +14,11 @@ def build():
     def node(cls, x, y):
         return ed.create_material_expression(mat, cls, x, y)
     def connect(a, output, b, pin):
-        if not ed.connect_material_expressions(a, output, b, pin):
-            raise RuntimeError("Cannot connect material input " + pin)
+        if ed.connect_material_expressions(a, output, b, pin):
+            return
+        if output == "RGB" and ed.connect_material_expressions(a, "", b, pin):
+            return
+        raise RuntimeError("Cannot connect material input " + pin)
     def sample(key, y):
         n = node(unreal.MaterialExpressionTextureSampleParameter2D, -900, y)
         n.set_editor_property("parameter_name", key)
